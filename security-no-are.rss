@@ -15,7 +15,7 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	<atom:link href="https://www.tsujileaks.com/?feed=podcast" rel="self" type="application/rss+xml" />
 	<link>http://www.tsujileaks.com</link>
 	<description>ゆるーいセキュリティのポッドキャストですよ。</description>
-	<lastBuildDate>Tue, 24 Nov 2026 12:47:11 +0000</lastBuildDate>
+	<lastBuildDate>Tue, 01 Dec 2026 11:00:29 +0000</lastBuildDate>
 	<language>ja</language>
 	<sy:updatePeriod>hourly</sy:updatePeriod>
 	<sy:updateFrequency>1</sy:updateFrequency>
@@ -52,6 +52,40 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	<podcast:guid>b8ed8459-0ae7-5ff2-b138-e9316aed3d80</podcast:guid>
 	<rawvoice:subscribe feed="https://www.tsujileaks.com/?feed=podcast" itunes="https://podcasts.apple.com/jp/podcast/%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3%E3%81%AE%E3%82%A2%E3%83%AC-%E4%BB%AE/id431514172"></rawvoice:subscribe>
 	<item>
+		<title>第326回 サンタはいつやってくる！？スペシャル！</title>
+		<link>https://www.tsujileaks.com/?p=2422</link>
+		<pubDate>Tue, 01 Dec 2026 11:00:29 +0000</pubDate>
+		<guid isPermaLink="false">https://www.tsujileaks.com/?p=2422</guid>
+		<comments>https://www.tsujileaks.com/?p=2422#respond</comments>
+		<wfw:commentRss>https://www.tsujileaks.com/?feed=rss2&#038;p=2422</wfw:commentRss>
+		<slash:comments>0</slash:comments>
+		<category><![CDATA[podcast]]></category>
+		<description><![CDATA[<p>・<a href="https://attack.mitre.org/tactics/TA0001/">Initial Access, Tactic TA0001 &#8211; Enterprise | MITRE ATT&amp;CK®</a><br />
+・<a href="https://atmarkit.itmedia.co.jp/ait/articles/2606/22/news008.html">「セキュリティのアレ」の3人が事例から導く、サプライチェーン攻撃対策の楔：TeamPCPによる攻撃の構造も解説 &#8211; ＠IT</a><br />
+・<a href="https://attack.mitre.org/techniques/T1204/">User Execution, Technique T1204 &#8211; Enterprise | MITRE ATT&amp;CK®</a><br />
+・<a href="https://www.troyhunt.com/heres-why-data-breach-disclosure-is-so-hard-lessons-from-hundreds-of-emails-with-hacked-companies/">Troy Hunt: Here&#8217;s Why Data Breach Disclosure is so Hard: Lessons from Hundreds of Emails with Hacked Companies</a><br />
+・<a href="https://www.fsa.go.jp/ordinary/chuui/chuui_phishing.html">インターネット取引サービスへの不正アクセス・不正取引にご注意ください：金融庁</a><br />
+・<a href="https://news.yahoo.co.jp/expert/articles/4fd22ec1206865c935672ec57affb30232491cd3">証券口座での不正取引が10月に再び増加　どういう手法なのか（山口健太） &#8211; エキスパート &#8211; Yahoo!ニュース</a><br />
+・<a href="https://www.sbisec.co.jp/ETGate/?_ControlID=WPLETmgR001Control&amp;_PageID=WPLETmgR001Mdtl30&amp;_ActionID=DefaultAID&amp;_DataStoreID=DSWPLETmgR001Control&amp;OutSide=on&amp;getFlg=on&amp;burl=search_home&amp;cat1=home&amp;cat2=info&amp;dir=info&amp;file=home_info261002_phishing.html">GoogleやApple等のアカウント情報を窃取するフィッシング詐欺にご注意ください｜SBI証券</a><br />
+・<a href="https://www.bloomberg.com/jp/news/articles/2026-11-16/TOKNUET96OSI00#gsc.tab=0">10月の証券口座の不正取引額､前月比40倍の80億円－パスキー未導入で &#8211; Bloomberg</a><br />
+・<a href="https://www.itmedia.co.jp/mobile/articles/2611/20/news069.html">GoogleやAppleなどのアカウント乗っ取りでPayPay不正利用の事例　サポートが注意喚起 &#8211; ITmedia Mobile</a></p>
+<p>&nbsp;<br />
+<a href="http://www.tsujileaks.com/wp-content/uploads/nemui.png"><img fetchpriority="high" decoding="async" src="http://www.tsujileaks.com/wp-content/uploads/nemui-300x198.png" alt="" width="300" height="198" class="alignnone size-medium wp-image-2423" srcset="https://www.tsujileaks.com/wp-content/uploads/nemui-300x198.png 300w, https://www.tsujileaks.com/wp-content/uploads/nemui-1024x675.png 1024w, https://www.tsujileaks.com/wp-content/uploads/nemui-768x506.png 768w, https://www.tsujileaks.com/wp-content/uploads/nemui-1536x1012.png 1536w, https://www.tsujileaks.com/wp-content/uploads/nemui.png 1545w" sizes="(max-width: 300px) 100vw, 300px" /></a><br />
+&nbsp;</p>
+<p>辻伸弘メモ：一旦更新優先です。</p>
+<p>&nbsp;<br />
+【チャプター】<br />
+| いつもの雑談から | 00:00 |<br />
+| お便りのコーナー | 05:49 |<br />
+| (T) Initial Access について整理してみた | 19:25 |<br />
+| (P) Troy Hunt さんによる組織とのメールのやりとりの分析 | 32:38 |<br />
+| (N) 証券口座での不正取引が再び増加したのはなぜか ? | 46:49 |<br />
+| オススメのアレ | 61:37 |</p><p>The post <a href="https://www.tsujileaks.com/?p=2422">第326回 サンタはいつやってくる！？スペシャル！</a> first appeared on <a href="https://www.tsujileaks.com">podcast - #セキュリティのアレ</a>.</p>]]></description>
+		<enclosure url="https://www.tsujileaks.com/media/are_261201_duoha.mp3" length="32424821" type="audio/mpeg" />
+		<itunes:episodeType>full</itunes:episodeType>
+		<itunes:duration>1:07:21</itunes:duration>
+	</item>
+	<item>
 		<title>第325回 今日から冬ということにします！スペシャル！</title>
 		<link>https://www.tsujileaks.com/?p=2419</link>
 		<pubDate>Mon, 23 Nov 2026 23:00:09 +0000</pubDate>
@@ -77,7 +111,7 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 ・<a href="https://yudetaro.jp/%e3%83%90%e3%83%bc%e3%82%b9%e3%83%87%e3%83%bc%e3%82%af%e3%83%a9%e3%83%96%e7%b5%82%e4%ba%86%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b/">バースデークラブ終了のお知らせ – ゆで太郎 ゆで太郎システム</a><br />
 ・<a href="https://minhaya.com/">みんなで早押しクイズ(みんはや)</a></p>
 <p>&nbsp;<br />
-<a href="http://www.tsujileaks.com/wp-content/uploads/StartWinter.png"><img fetchpriority="high" decoding="async" src="http://www.tsujileaks.com/wp-content/uploads/StartWinter-300x198.png" alt="" width="300" height="198" class="alignnone size-medium wp-image-2420" srcset="https://www.tsujileaks.com/wp-content/uploads/StartWinter-300x198.png 300w, https://www.tsujileaks.com/wp-content/uploads/StartWinter-1024x675.png 1024w, https://www.tsujileaks.com/wp-content/uploads/StartWinter-768x506.png 768w, https://www.tsujileaks.com/wp-content/uploads/StartWinter-1536x1012.png 1536w, https://www.tsujileaks.com/wp-content/uploads/StartWinter.png 1545w" sizes="(max-width: 300px) 100vw, 300px" /></a><br />
+<a href="http://www.tsujileaks.com/wp-content/uploads/StartWinter.png"><img decoding="async" src="http://www.tsujileaks.com/wp-content/uploads/StartWinter-300x198.png" alt="" width="300" height="198" class="alignnone size-medium wp-image-2420" srcset="https://www.tsujileaks.com/wp-content/uploads/StartWinter-300x198.png 300w, https://www.tsujileaks.com/wp-content/uploads/StartWinter-1024x675.png 1024w, https://www.tsujileaks.com/wp-content/uploads/StartWinter-768x506.png 768w, https://www.tsujileaks.com/wp-content/uploads/StartWinter-1536x1012.png 1536w, https://www.tsujileaks.com/wp-content/uploads/StartWinter.png 1545w" sizes="(max-width: 300px) 100vw, 300px" /></a><br />
 &nbsp;</p>
 <p>辻伸弘メモ：冬認定。タイトルの趣向を変えた。過去回のレポート記事は読んでほしい！ソロ活動。何事も棚卸し大事。最近揃わない。ブログのエントリーを見に行くマルウェア懐かしい。どういうコミュニケーションがあってバージョンアップに至ったのか。何でも2Shell。久々の合格報告ありがとうございます！5点10点の表現ほんまええ！実は1回いただいてます。自分だけ1回だった。配布用ステッカーもあるんやで！ベンダーへの通知ポリシーのほうが変更される。CVEはもう10万超えてるんですよね。重複報告が目立つということは攻撃者も。まずは30日短くなる。次に60日になる。次に30日になる予定。これよりも厳しいものがあるのかぁ。相当な負担になりそう。無くなるものも出てきそう。その影響範囲はかなり大きくなりそう。気になる子ちゃん。情報セキュリティ事故対応アワードを見据えてみるとちょっと不安になってきたのがきっかけ。12項目に整理しました。ランキングではないのです。アルカディアは「攻撃と対応の可視化」、アララは「数字と照合情報の具体性」、タイムズモビリティは「情報の保存方針の見直し」、ベーシックは「攻撃経路別の説明」、グッドスマイルカンパニーは「分からないことを明示する透明性」。即時性が必要な情報については別途仕組みが必要だと思う。</p>
 <p>&nbsp;<br />
@@ -137,7 +171,7 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 ・<a href="https://announcements.bybit.com/en/article/incident-update-unauthorized-activity-involving-eth-cold-wallet-blt292c0454d26e9140/">Bybit Announcement | Incident Update: Unauthorized Activity Involving ETH Cold Wallet</a><br />
 ・<a href="https://www.ginco.co.jp/news/20250128_pressrelease">当社サービスへのサイバー攻撃に関するご報告 | Ginco</a></p>
 <p>&nbsp;<br />
-<a href="http://www.tsujileaks.com/wp-content/uploads/DueDiliyanceBiyance.png"><img decoding="async" src="http://www.tsujileaks.com/wp-content/uploads/DueDiliyanceBiyance-300x200.png" alt="" width="300" height="200" class="alignnone size-medium wp-image-2409" srcset="https://www.tsujileaks.com/wp-content/uploads/DueDiliyanceBiyance-300x200.png 300w, https://www.tsujileaks.com/wp-content/uploads/DueDiliyanceBiyance-1024x683.png 1024w, https://www.tsujileaks.com/wp-content/uploads/DueDiliyanceBiyance-768x512.png 768w, https://www.tsujileaks.com/wp-content/uploads/DueDiliyanceBiyance.png 1536w" sizes="(max-width: 300px) 100vw, 300px" /></a><br />
+<a href="http://www.tsujileaks.com/wp-content/uploads/DueDiliyanceBiyance.png"><img loading="lazy" decoding="async" src="http://www.tsujileaks.com/wp-content/uploads/DueDiliyanceBiyance-300x200.png" alt="" width="300" height="200" class="alignnone size-medium wp-image-2409" srcset="https://www.tsujileaks.com/wp-content/uploads/DueDiliyanceBiyance-300x200.png 300w, https://www.tsujileaks.com/wp-content/uploads/DueDiliyanceBiyance-1024x683.png 1024w, https://www.tsujileaks.com/wp-content/uploads/DueDiliyanceBiyance-768x512.png 768w, https://www.tsujileaks.com/wp-content/uploads/DueDiliyanceBiyance.png 1536w" sizes="auto, (max-width: 300px) 100vw, 300px" /></a><br />
 &nbsp;</p>
 <p>辻伸弘メモ：出張先のエレベータで起きた事件。ロックンロールくらい鳴り止まなかった。聖地という新しい概念。昨今のインシデントに対するアクションへのコメントへのコメント。役割を意識していきたい。これも過去の経験があってのことなんですけどね。皆さんの聴き始めたきっかけは気になるものです。1兆円って。どうしてもクレイマークレイマー思い出すんです。1人の侵害から始まったにしては。初期アクセスの後にどうして止まらなかったのか。こうすればよかったの学びが欲しい。対策や信用に偏りがあるのかもしれない。脆弱性管理好きとして思うこと。対策もお金もバランス大事。「AIで攻撃を高度化」ではなく「AIで攻撃を効率化」と考えている。知人の相談から始まった調査。その調査の観点を共有します。「誰の会社か」「誰が作るか」「何がどこへ行くか」「誰が触れるか」「何かあったら誰が直すか」。公式文書に書かれていた住所を調べた。そこから別の会社が出てきた。文書を比べた。人を見た。製品の資料を見た。会社の開示資料を見た。株主を一段ずつ上へたどった。「確認できた事実」「そこから生まれた疑問」「まだ確認できていないこと」これは分けて進めないといけない。深掘り加減。聞くことリストも作る。使い続けてくれていた。</p>
 <p>&nbsp;<br />
@@ -350,33 +384,9 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 		<link>https://www.tsujileaks.com/?p=2368</link>
 		<pubDate>Mon, 07 Sep 2026 11:00:43 +0000</pubDate>
 		<guid isPermaLink="false">https://www.tsujileaks.com/?p=2368</guid>
-		<comments>https://www.tsujileaks.com/?p=2368#respond</comments>
-		<wfw:commentRss>https://www.tsujileaks.com/?feed=rss2&#038;p=2368</wfw:commentRss>
-		<slash:comments>0</slash:comments>
-		<category><![CDATA[podcast]]></category>
-		<description><![CDATA[<p>・<a href="https://imagine-dumplings.amebaownd.com/">原宿餃子楼</a><br />
-・<a href="https://proton.me/blog/august-27-outage-incident-report">August 27 outage: Incident report | Proton</a><br />
-・<a href="https://www.morinaga.co.jp/ramune/">ラムネ｜森永製菓株式会社</a><br />
-・<a href="https://www.virtualizor.com/blog/security-incident-bgp-hijacking/">Security Incident – BGP Hijacking – Virtualizor</a><br />
-・<a href="https://www.kentik.com/blog/latest-bgp-hijack-targets-hosting-software-vendor/">Latest BGP Hijack Targets Hosting Software Vendor | Kentik Blog</a><br />
-・<a href="https://www.cisa.gov/news-events/cybersecurity-advisories/aa25-071a">#StopRansomware: Medusa Ransomware | CISA</a><br />
-・<a href="https://www.huntress.com/blog/nezha-china-nexus-threat-actor-tool">The Crown Prince, Nezha | Huntress</a><br />
-・<a href="https://www.ktv.jp/gto2026/">GTO | 関西テレビ放送 カンテレ</a><br />
-・<a href="https://www.ntv.co.jp/oresuka/">俺のスカート、どこ行った？｜日本テレビ</a></p>
-<p>&nbsp;<br />
-<a href="http://www.tsujileaks.com/wp-content/uploads/cook.jpg"><img loading="lazy" decoding="async" src="http://www.tsujileaks.com/wp-content/uploads/cook-300x300.jpg" alt="" width="300" height="300" class="alignnone size-medium wp-image-2369" srcset="https://www.tsujileaks.com/wp-content/uploads/cook-300x300.jpg 300w, https://www.tsujileaks.com/wp-content/uploads/cook-150x150.jpg 150w, https://www.tsujileaks.com/wp-content/uploads/cook-144x144.jpg 144w, https://www.tsujileaks.com/wp-content/uploads/cook.jpg 500w" sizes="auto, (max-width: 300px) 100vw, 300px" /></a><br />
-&nbsp;</p>
-<p>辻伸弘メモ：30分はかなり短い。不満。再放送してほしいねん。久々の3人でご飯。入ってきてからのこと。冷却故障再び。想定の幅。どんなお便りもありがたいんですよ。知らん人からの招待に気をつけて。日本にも来てるって！注意喚起って何かしら目を引くものあるといいですよね。Asanaとかもあるんかな。こういった攻撃は状況全体を見渡す形での管理しにくそう。知り合いや同じ組織の人から来るのは何故なのか。どこまでそういったリストを用いているのか知りたい。先行マルウェア。割とそこそこ発生しているんですね。BGPハイジャックの後、悪意のあるアップデートを配信ってこれきついなぁ。証明書まで用意されたらインストール後まで気付きようないやん。配布されたもので認証情報が取られた？狙われた顧客のジャンルを考えると影響範囲が広がりそうなインシデントですね。3CXの例ですね。自分たちの管理が及ぶところかそうでないところかでレスポンスの迅速さに影響でそう。便利さと安全性のバランス。バレンタインデーが最後のリークであるMadusaの話。保険というか医療関係でしたね。IABの募集は結構前の印象あった。広範囲に攻撃していけそうなところをフィルタする仕組み。開けて閉めて。ネットワーク全体を効率的に管理する方向に進んでいると思う。時間の経過で変化するものとしなさそうなものの見極め、ジェネリックな部分はどこかを考えることは大事です。28年ぶりでした。<br />
-&nbsp;</p>
-<p>&nbsp;<br />
-【チャプター】<br />
-| いつもの雑談から | 00:00 |<br />
-| お便りのコーナー | 05:27 |<br />
-| (P) Slack の不正なワークスペース招待への注意喚起 | 18:50 |<br />
-| (N) BGP ハイジャックによるソフトウェアサプライチェーン攻撃 | 30:40 |<br />
-| (T) Medusa ランサムウェアの攻撃活動 | 46:54 |<br />
-| オススメのアレ | 62:30 |</p>
-<p>&nbsp;</p><p>The post <a href="https://www.tsujileaks.com/?p=2368">第316回 励まして！褒めて！スペシャル！</a> first appeared on <a href="https://www.tsujileaks.com">podcast - #セキュリティのアレ</a>.</p>]]></description>
+		<description>&lt;p&gt;・原宿餃子楼 ・August 27 outage: Incident report | Proton ・ラムネ｜森永製菓株式会社 ・Security Incident – BGP Hijacking – Virtuali … &lt;/p&gt;
+&lt;p class=&quot;link-more&quot;&gt;&lt;a href=&quot;https://www.tsujileaks.com/?p=2368&quot; class=&quot;read-more&quot;&gt;もっと読む&lt;span class=&quot;screen-reader-text&quot;&gt; &quot;第316回 励まして！褒めて！スペシャル！&quot;&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;The post &lt;a href=&quot;https://www.tsujileaks.com/?p=2368&quot;&gt;第316回 励まして！褒めて！スペシャル！&lt;/a&gt; first appeared on &lt;a href=&quot;https://www.tsujileaks.com&quot;&gt;podcast - #セキュリティのアレ&lt;/a&gt;.&lt;/p&gt;</description>
 		<enclosure url="https://www.tsujileaks.com/media/are_260907_tochigi.mp3" length="33341393" type="audio/mpeg" />
 		<itunes:episodeType>full</itunes:episodeType>
 		<itunes:duration>1:09:15</itunes:duration>
